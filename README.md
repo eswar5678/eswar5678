@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi there, I'm Marri Eswar Bharath! 👋
 
-<!--
-**eswar5678/eswar5678** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer who loves building web apps, games, and tools. I'm currently looking for opportunities to collaborate on exciting projects with other people!
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 💻 My main tech stack includes **JavaScript, TypeScript, HTML, and Dart**.
+- 🤝 Always open to open-source collaborations and building cool stuff together.
+- 💡 Check out some of my recent work like [MathsExpressionToVisual](https://github.com/eswar5678/MathsExpressionToVisual) or my [HousieGameapp](https://github.com/eswar5678/HousieGameapp) built with Dart.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Languages:** JavaScript, TypeScript, Dart, HTML/CSS
+- **Tools:** Git, GitHub
+
+## 📫 How to reach me
+*Feel free to explore my repositories or open an issue on any of my projects if you'd like to collaborate!*
+
+---
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=eswar5678&show_icons=true&theme=radical" alt="Marri Eswar Bharath's GitHub Stats" />
+</p>
